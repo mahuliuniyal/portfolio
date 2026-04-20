@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahuli Uniyal | Software Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Mahuli Uniyal - Software Engineering student specializing in backend systems, cloud computing, and AI-driven applications.">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">MAHULI<span>.</span></a>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <span class="badge" id="hero-badge">Available for Internships 2027</span>
+                    <h1>Engineering Scalable <br> <span style="color: var(--accent);">AI & Backend</span> Systems</h1>
+                    <p>I'm Mahuli Uniyal, a Software Engineering student focused on building high-performance REST APIs, real-time fraud detection systems, and automated CI/CD pipelines.</p>
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="grid-2" style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start;">
+                    <div>
+                        <h2 class="section-title">About Me</h2>
+                        <p style="font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 2rem;">
+                            Software Engineering student with hands-on experience in backend systems, cloud computing, and AI-driven applications. 
+                            Proficient in Java and Python with strong foundations in Data Structures, Algorithms, and system design. 
+                            Experienced in building scalable REST APIs, real-time systems, and containerized applications in Linux environments.
+                        </p>
+                        <div class="education-cards" style="display: grid; gap: 1rem;">
+                            <div class="glass-card" style="padding: 1.5rem;">
+                                <h4 style="color: var(--accent); margin-bottom: 0.5rem;">SRM IST-Kattankulathur (2027)</h4>
+                                <p>B.Tech in Software Engineering &bull; CGPA 8.95</p>
+                            </div>
+                            <div class="glass-card" style="padding: 1.5rem;">
+                                <h4 style="color: var(--accent); margin-bottom: 0.5rem;">Brightlands School</h4>
+                                <p>Class XII (ISC) &bull; 92.75% | Class X &bull; 95%</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skills-section" id="skills">
+                        <h2 class="section-title">Technical Skills</h2>
+                        <div class="skills-grid">
+                            <div class="skill-category">
+                                <h3>Languages</h3>
+                                <div class="skill-tags">
+                                    <span class="badge">Java</span>
+                                    <span class="badge">Python</span>
+                                    <span class="badge">C</span>
+                                    <span class="badge">C++</span>
+                                    <span class="badge">SQL</span>
+                                </div>
+                            </div>
+                            <div class="skill-category">
+                                <h3>Tools & Tech</h3>
+                                <div class="skill-tags">
+                                    <span class="badge">Docker</span>
+                                    <span class="badge">Kubernetes</span>
+                                    <span class="badge">Jenkins</span>
+                                    <span class="badge">Git</span>
+                                    <span class="badge">Linux</span>
+                                    <span class="badge">Supabase</span>
+                                    <span class="badge">AWS</span>
+                                </div>
+                            </div>
+                            <div class="skill-category">
+                                <h3>Domain Knowledge</h3>
+                                <div class="skill-tags">
+                                    <span class="badge">Machine Learning</span>
+                                    <span class="badge">LangChain</span>
+                                    <span class="badge">NLP</span>
+                                    <span class="badge">REST APIs</span>
+                                    <span class="badge">Redis</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="section" id="experience">
+            <div class="container">
+                <h2 class="section-title">Experience</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">Dec 2025 - Jan 2026</div>
+                        <div class="glass-card">
+                            <h3>Software Developer Intern &bull; ONGC</h3>
+                            <p style="margin: 1rem 0;">Containerized HPC applications using Docker for cross-version RHEL compatibility. Optimized Linux environments with shell scripting to reduce environment dependency issues.</p>
+                            <div class="skill-tags">
+                                <span class="badge">Docker</span>
+                                <span class="badge">Linux</span>
+                                <span class="badge">Shell Scripting</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Jul 2025 - Aug 2025</div>
+                        <div class="glass-card">
+                            <h3>SWE Intern &bull; Final99 Systems</h3>
+                            <p style="margin: 1rem 0;">Developed full-stack interview management platform. Designed RESTful APIs for scheduling and candidate tracking in an Agile environment.</p>
+                            <div class="skill-tags">
+                                <span class="badge">REST APIs</span>
+                                <span class="badge">System Design</span>
+                                <span class="badge">Agile</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section" id="projects">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="glass-card project-card">
+                        <img src="assets/risk-scoring.png" alt="Risk Scoring Engine" class="project-img">
+                        <div class="project-info">
+                            <h3>Transaction Risk Engine</h3>
+                            <p>Real-time fraud detection API processing transactions with <100ms latency using ML-based risk scoring and Redis caching.</p>
+                            <div class="project-tags">
+                                <span class="badge">Flask</span>
+                                <span class="badge">Redis</span>
+                                <span class="badge">PostgreSQL</span>
+                                <span class="badge">ML</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="glass-card project-card">
+                        <img src="assets/ai-recommender.png" alt="AI Recommender" class="project-img">
+                        <div class="project-info">
+                            <h3>Book Recommender System</h3>
+                            <p>NLP-based system using transformer embeddings and LangChain for semantic search and personalized book recommendations.</p>
+                            <div class="project-tags">
+                                <span class="badge">Python</span>
+                                <span class="badge">LangChain</span>
+                                <span class="badge">NLP</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="glass-card project-card">
+                        <img src="assets/cicd-pipeline.png" alt="CI/CD Pipeline" class="project-img">
+                        <div class="project-info">
+                            <h3>Pipeline Automation</h3>
+                            <p>Built a comprehensive CI/CD pipeline using GitHub Actions for automated build, test, and deployment cycles.</p>
+                            <div class="project-tags">
+                                <span class="badge">Jenkins</span>
+                                <span class="badge">GitHub Actions</span>
+                                <span class="badge">DevOps</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 4 -->
+                    <div class="glass-card project-card">
+                        <img src="assets/calorie-predictor.png" alt="Calorie Predictor" class="project-img">
+                        <div class="project-info">
+                            <h3>CalPred: AI Predictor</h3>
+                            <p>XGBoost-based ML model for calorie prediction with feature engineering and hyperparameter optimization.</p>
+                            <div class="project-tags">
+                                <span class="badge">XGBoost</span>
+                                <span class="badge">Python</span>
+                                <span class="badge">Scikit-learn</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Certifications</h2>
+                <div class="grid-3" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem;">
+                    <div class="glass-card">
+                        <h4 style="margin-bottom: 0.5rem;">AWS Certified AI Practitioner</h4>
+                        <span class="badge">AWS &bull; 2026-2029</span>
+                    </div>
+                    <div class="glass-card">
+                        <h4 style="margin-bottom: 0.5rem;">SAP Generative AI Developer</h4>
+                        <span class="badge">SAP &bull; 2025-2028</span>
+                    </div>
+                    <div class="glass-card">
+                        <h4 style="margin-bottom: 0.5rem;">AWS Cloud Practitioner</h4>
+                        <span class="badge">AWS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section" id="contact">
+            <div class="container" style="text-align: center;">
+                <h2 class="section-title" style="margin: 0 auto 2rem;">Let's Build Something Great</h2>
+                <p style="color: var(--text-secondary); margin-bottom: 3rem; max-width: 600px; margin-inline: auto;">
+                    I'm currently looking for internship opportunities for Summer 2026 and Winter 2026. 
+                    Feel free to reach out for collaborations or just a tech chat!
+                </p>
+                <div style="display: flex; justify-content: center; gap: 2rem; font-size: 2rem;">
+                    <a href="mailto:mu4611@srmist.edu.in" title="Email"><i class="ph ph-envelope"></i></a>
+                    <a href="https://github.com/mahuliuniyal" target="_blank" title="GitHub"><i class="ph ph-github-logo"></i></a>
+                    <a href="https://www.linkedin.com/in/mahuli-uniyal-45ba812b2/" target="_blank" title="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                    <a href="https://leetcode.com/u/mahuliuniyal/" target="_blank" title="LeetCode"><i class="ph ph-code"></i></a>
+                </div>
+                <p style="margin-top: 4rem; color: var(--text-secondary); font-size: 0.9rem;">
+                    &copy; 2026 Mahuli Uniyal. Built with passion & AI.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
